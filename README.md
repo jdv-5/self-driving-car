@@ -7,26 +7,30 @@
 </div>
 
  This implementation uses the classic neuroevolution approach, which uses evolutive algorithms and neural networks with fixed topology. it also has a procedural circuit generator based on the chaikin algorithm, so that 
- the cars can really learn on any circuit generated.
+ the cars can really learn on almost any circuit generated.
 
 ## Features
 
-- The collision system logic is made with a spatial hash grid to optimize the environment
-- There are two config files, config_test.py and config_train.py, each one have the hyperparameters for the evolution algorithm (in the case of config_train.py), parameters of the circuit generation, etc
-- All cars have at least two inputs: speed and angular velocity, in adittion to the raycasts (every time that you change the number of rays you`ll have to change the number of inputs in the neuronal network)
+- The collision system logic is made with a spatial hash grid to optimize the environment.
+- There are two config files, config_test.py and config_train.py, each one have hyperparameters for the training phase and testing phase.
+- All cars have at least two inputs: speed and angular velocity, in adittion to the raycasts (every time that you change the number of rays you`ll have to change the number of inputs in the neuronal network).
+
+
+## Project Structure
+
 
 
  ## Quickstart
 
-  First clone the repository inside one directory:
+  First clone the repository inside a directory:
 
   `git clone https://github.com/jdv-5/self-driving-car.git`
 
-  First install all the packages from the requirements.txt file doing:
+  After of that, install all the packages from the requirements.txt file executing:
 
   `pip install -r requirements.txt`
 
- the "saves" directory has already the checkpoint and best gen files by default, so you can start to train just executing the command: 
+ the "saves" directory has already checkpoint and best gen files by default, so you can start to train just executing the command: 
  
  `python train.py`
 
@@ -34,6 +38,5 @@
 
   `python test.py`
 
-## 
 
   
