@@ -15,7 +15,7 @@
 - There are two config files, config_test.py and config_train.py, each of which have hyperparameters for training and testing phase.
 - All cars have at least two inputs: speed and angular velocity, in adittion to the raycasts (every time that you change the number of rays you`ll have to change the number of inputs in the neuronal network).
 - The circuit contains a given number of checkpoints, so when a car passes it, the car receives a reward
-- The neural network is multi-output and has always four outputs (forward, backward, left and right) it uses tanh as activation function
+- The neural network is multi-output and has always two outputs in the range of (-1 - 1) and it uses tanh as activation function.
 
 ## Hyperparameters
 
@@ -145,7 +145,7 @@
   `python test.py`
 
 
-**Note: there could be bugs and errors, especially in circuit generation**
+**Note: there could be bugs and errors, especially in circuit generation.**
 
 
   
